@@ -63,6 +63,7 @@ describe("sync-service", () => {
       const endpoint = await getSyncEndpoint().catch(() => DEFAULT_SYNC_ENDPOINT);
       // Si le coffre est verrouillé, on attrape l'erreur et on vérifie le défaut.
       expect(endpoint).toBe(DEFAULT_SYNC_ENDPOINT);
+      expect(DEFAULT_SYNC_ENDPOINT).toBe("https://velora-sync.github-schedule779.workers.dev");
     });
   });
 

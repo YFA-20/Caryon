@@ -17,7 +17,7 @@ compatibility_flags = ["nodejs_compat"]
 [[d1_databases]]
 binding = "DB"
 database_name = "velora-sync"
-database_id = "REMPLACER_PAR_L_ID_D1"
+database_id = "9288b0ed-a295-4188-b2f3-0ef75315e2da"
 
 # R2 : stockage des payloads chiffrés (blobs opaques).
 [[r2_buckets]]
